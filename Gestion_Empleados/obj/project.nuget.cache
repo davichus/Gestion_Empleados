@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "iOpcpkPDebQ=",
+  "dgSpecHash": "3ddTMhGpdaU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\USUARIO\\source\\repos\\Gestion_Empleados\\Gestion_Empleados\\Gestion_Empleados.Api.csproj",
+  "projectFilePath": "C:\\Users\\USUARIO\\Desktop\\Instituto Japon\\Poryectos POO\\Gestion_Empleados\\Gestion_Empleados\\Gestion_Empleados.Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\USUARIO\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.14\\microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",
-    "C:\\Users\\USUARIO\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.15\\microsoft.entityframeworkcore.10.0.15.nupkg.sha512",
-    "C:\\Users\\USUARIO\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.15\\microsoft.entityframeworkcore.abstractions.10.0.15.nupkg.sha512",
-    "C:\\Users\\USUARIO\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.15\\microsoft.entityframeworkcore.analyzers.10.0.15.nupkg.sha512",
+    "C:\\Users\\USUARIO\\.nuget\\packages\\microsoft.entityframeworkcore\\9.0.0\\microsoft.entityframeworkcore.9.0.0.nupkg.sha512",
+    "C:\\Users\\USUARIO\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\9.0.0\\microsoft.entityframeworkcore.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\USUARIO\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\9.0.0\\microsoft.entityframeworkcore.analyzers.9.0.0.nupkg.sha512",
     "C:\\Users\\USUARIO\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\9.0.0\\microsoft.entityframeworkcore.relational.9.0.0.nupkg.sha512",
     "C:\\Users\\USUARIO\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512",
     "C:\\Users\\USUARIO\\.nuget\\packages\\mysqlconnector\\2.4.0\\mysqlconnector.2.4.0.nupkg.sha512",
@@ -19,9 +19,9 @@
       "code": "NU1902",
       "level": "Warning",
       "message": "El paquete \"MySqlConnector\" 2.4.0 tiene una vulnerabilidad de gravedad moderada conocida, https://github.com/advisories/GHSA-473q-m89c-ghf8",
-      "projectPath": "C:\\Users\\USUARIO\\source\\repos\\Gestion_Empleados\\Gestion_Empleados\\Gestion_Empleados.Api.csproj",
+      "projectPath": "C:\\Users\\USUARIO\\Desktop\\Instituto Japon\\Poryectos POO\\Gestion_Empleados\\Gestion_Empleados\\Gestion_Empleados.Api.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\USUARIO\\source\\repos\\Gestion_Empleados\\Gestion_Empleados\\Gestion_Empleados.Api.csproj",
+      "filePath": "C:\\Users\\USUARIO\\Desktop\\Instituto Japon\\Poryectos POO\\Gestion_Empleados\\Gestion_Empleados\\Gestion_Empleados.Api.csproj",
       "libraryId": "MySqlConnector",
       "targetGraphs": [
         "net10.0"
